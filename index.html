@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome 2027 | A New Beginning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>✨ Hello 2027</h2>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#wishes">Wishes</a>
+        <a href="#memories">Memories</a>
+        <a href="#generator">Create Wish</a>
+    </div>
+
+    <button id="musicBtn">🎵 Play Music</button>
+</nav>
+
+<main>
+
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+
+        <div class="welcome-badge">
+            ✨ THE BEGINNING OF SOMETHING BEAUTIFUL ✨
+        </div>
+
+        <p class="tagline">365 New Opportunities Await</p>
+
+        <h1>HAPPY NEW YEAR</h1>
+
+        <h2 class="year">2027 🎆</h2>
+
+        <p>A new year. A new beginning. A thousand new possibilities.</p>
+
+        <div id="countdown">
+            <div><span id="days">00</span><small>Days</small></div>
+            <div><span id="hours">00</span><small>Hours</small></div>
+            <div><span id="minutes">00</span><small>Minutes</small></div>
+            <div><span id="seconds">00</span><small>Seconds</small></div>
+        </div>
+
+        <button class="celebrate-btn" onclick="celebrate()">
+            🎉 Celebrate Now
+        </button>
+
+    </section>
+
+
+    <!-- WISHES SECTION -->
+    <section class="wishes" id="wishes">
+
+        <h2>💌 A Little Wish for You</h2>
+
+        <p id="randomWish">
+            May 2027 bring you happiness, success and beautiful memories!
+        </p>
+
+        <button onclick="newWish()">
+            ✨ Get Another Wish
+        </button>
+
+    </section>
+
+
+    <!-- MEMORIES SECTION -->
+    <section class="memories" id="memories">
+
+        <h2>🌟 Our Journey Through 2026</h2>
+
+        <p>12 months. Countless memories. One beautiful journey.</p>
+
+        <div class="timeline">
+
+            <div class="month-card">
+                <span>❄️</span>
+                <h3>January</h3>
+                <p>New beginnings and fresh dreams.</p>
+            </div>
+
+            <div class="month-card">
+                <span>💖</span>
+                <h3>February</h3>
+                <p>Love, laughter and special moments.</p>
+            </div>
+
+            <div class="month-card">
+                <span>🌸</span>
+                <h3>March</h3>
+                <p>Growing, learning and glowing.</p>
+            </div>
+
+            <div class="month-card">
+                <span>☀️</span>
+                <h3>April</h3>
+                <p>New adventures and happy days.</p>
+            </div>
+
+            <div class="month-card">
+                <span>🌈</span>
+                <h3>May</h3>
+                <p>Colorful moments to remember.</p>
+            </div>
+
+            <div class="month-card">
+                <span>🌻</span>
+                <h3>June</h3>
+                <p>Halfway through a wonderful year.</p>
+            </div>
+
+            <div class="month-card">
+                <span>🎉</span>
+                <h3>July</h3>
+                <p>Celebrations and new experiences.</p>
+            </div>
+
+            <div class="month-card">
+                <span>🌺</span>
+                <h3>August</h3>
+                <p>Making every moment count.</p>
+            </div>
+
+            <div class="month-card">
+                <span>🍂</span>
+                <h3>September</h3>
+                <p>Lessons, growth and achievements.</p>
+            </div>
+
+            <div class="month-card">
+                <span>🎃</span>
+                <h3>October</h3>
+                <p>Little joys and big smiles.</p>
+            </div>
+
+            <div class="month-card">
+                <span>🍁</span>
+                <h3>November</h3>
+                <p>Gratitude for every blessing.</p>
+            </div>
+
+            <div class="month-card">
+                <span>🎄</span>
+                <h3>December</h3>
+                <p>Ending the year with beautiful memories.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GREETING GENERATOR -->
+    <section class="generator" id="generator">
+
+        <h2>🎁 Create Your New Year Wish</h2>
+
+        <input
+            type="text"
+            id="visitorName"
+            placeholder="Enter your name"
+        >
+
+        <button onclick="generateWish()">
+            Generate My Wish
+        </button>
+
+        <p id="generatedWish"></p>
+
+        <button
+            id="shareBtn"
+            onclick="shareWish()"
+            style="display:none;"
+        >
+            📲 Share on WhatsApp
+        </button>
+
+    </section>
+
+</main>
+
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- FOOTER -->
+<footer>
+    Made with ❤️ to welcome 2027
+    <p>Wishing everyone a wonderful year ahead!</p>
+</footer>
+
+
+<!-- FIREWORKS -->
+<canvas id="fireworks"></canvas>
+
+
+<!-- BACK TO TOP -->
+<button
+    id="topBtn"
+    onclick="window.scrollTo({top:0,behavior:'smooth'})"
+>
+    ↑
+</button>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

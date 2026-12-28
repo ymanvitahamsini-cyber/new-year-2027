@@ -1,0 +1,363 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #090020, #180044, #35004f);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+nav h2 {
+    color: #ffd700;
+}
+
+button {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    background: linear-gradient(45deg, #ff0080, #ffae00);
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #ff00cc;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.tagline {
+    color: #ffd700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    background: linear-gradient(90deg, #ff0080, #ffcc00, #00eaff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 30px rgba(255, 0, 200, 0.3);
+}
+
+.year {
+    font-size: 6rem;
+    color: #ffd700;
+    text-shadow: 0 0 30px #ff0080;
+    animation: glow 2s infinite alternate;
+}
+
+.hero > p:not(.tagline) {
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 15px #ff0080; }
+    to { text-shadow: 0 0 40px #ffd700, 0 0 60px #ff0080; }
+}
+
+#countdown {
+    display: flex;
+    gap: 18px;
+    margin: 40px 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#countdown div {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 215, 0, 0.5);
+    border-radius: 15px;
+    padding: 20px;
+    min-width: 90px;
+    box-shadow: 0 0 15px rgba(255, 0, 200, 0.2);
+}
+
+#countdown span {
+    display: block;
+    font-size: 2rem;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+#countdown small {
+    color: #ddd;
+}
+
+.celebrate-btn {
+    font-size: 1.1rem;
+    padding: 15px 30px;
+}
+
+.wishes, .memories, .generator {
+    padding: 70px 20px;
+    margin: 25px auto;
+    max-width: 1000px;
+}
+
+section h2 {
+    color: #ffd700;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.wishes p, .memories p {
+    line-height: 1.8;
+    color: #ddd;
+}
+
+.memory-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.memory-card {
+    background: linear-gradient(135deg, #ff0080, #6500cc);
+    padding: 35px 20px;
+    border-radius: 20px;
+    min-width: 200px;
+    flex: 1;
+    box-shadow: 0 0 20px rgba(255, 0, 200, 0.3);
+    transition: 0.3s;
+}
+
+.memory-card:hover {
+    transform: translateY(-10px);
+}
+
+.generator input {
+    padding: 15px;
+    border-radius: 25px;
+    border: 2px solid #ff00aa;
+    outline: none;
+    margin: 10px;
+    width: min(280px, 90%);
+}
+
+#generatedWish {
+    margin-top: 25px;
+    color: #ffd700;
+    font-size: 1.2rem;
+}
+
+footer {
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.4);
+    color: #ddd;
+}
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@media (max-width: 600px) {
+    nav {
+        padding: 15px;
+    }
+
+    nav h2 {
+        font-size: 1.1rem;
+    }
+
+    .year {
+        font-size: 4rem;
+    }
+
+    #countdown {
+        gap: 8px;
+    }
+
+    #countdown div {
+        min-width: 70px;
+        padding: 12px;
+    }
+
+    #countdown span {
+        font-size: 1.5rem;
+    }
+}
+
+/* PROFESSIONAL WELCOME ANIMATION */
+
+.welcome-badge {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 1px solid #ffd700;
+    border-radius: 30px;
+    color: #ffd700;
+    background: rgba(255, 215, 0, 0.08);
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 30px;
+    animation: fadeIn 2s ease-in-out infinite alternate;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0.5;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-5px);
+    }
+}
+
+.hero h1 {
+    animation: entrance 1.5s ease;
+}
+
+@keyframes entrance {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.memory-card {
+    cursor: pointer;
+}
+
+/* 2026 MEMORY TIMELINE */
+
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.month-card {
+    padding: 30px 15px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #ff0080, #6500cc);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.month-card:nth-child(even) {
+    background: linear-gradient(135deg, #0072ff, #00c6ff);
+}
+
+.month-card:nth-child(3n) {
+    background: linear-gradient(135deg, #ff8008, #ffc837);
+}
+
+.month-card span {
+    font-size: 2.5rem;
+}
+
+.month-card h3 {
+    margin: 15px 0;
+    color: white;
+}
+
+.month-card p {
+    font-size: 0.95rem;
+    color: white;
+}
+
+.month-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 10px 30px rgba(255, 0, 200, 0.4);
+}
+
+@media (max-width: 700px) {
+    .timeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    .timeline {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* FINAL WEBSITE POLISH */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffd700;
+}
+
+#topBtn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 25px;
+    display: none;
+    z-index: 20;
+    padding: 0;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
