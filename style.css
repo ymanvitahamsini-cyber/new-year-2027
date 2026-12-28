@@ -361,3 +361,34 @@ html {
         gap: 15px;
     }
 }
+
+/* SOCIAL SHARING BUTTONS */
+
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.social-buttons button {
+    min-width: 120px;
+    background: linear-gradient(45deg, #ff0080, #6500cc);
+}
+
+.footer-credit {
+    margin-top: 25px;
+    color: #ffd700;
+}
+.qr-section {
+    margin: 30px auto;
+}
+
+.qr-section img {
+    width: 170px;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    margin-top: 15px;
+}

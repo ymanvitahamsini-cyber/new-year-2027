@@ -190,3 +190,29 @@ window.addEventListener("scroll", () => {
     }
 });
 
+// SOCIAL MEDIA SHARING
+
+const websiteURL = "https://ymanvitahamsini-cyber.github.io/new-year-2027/";
+
+function shareWebsite(platform) {
+    const message = "🎆 Celebrate the New Year 2027 with me! Visit this website: " + websiteURL;
+
+    if (platform === "whatsapp") {
+        window.open("https://wa.me/?text=" + encodeURIComponent(message), "_blank");
+    }
+
+    else if (platform === "facebook") {
+        window.open("https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(websiteURL), "_blank");
+    }
+
+    else if (platform === "telegram") {
+        window.open("https://t.me/share/url?url=" + encodeURIComponent(websiteURL) + "&text=" + encodeURIComponent("Welcome 2027! 🎉"), "_blank");
+    }
+
+    else if (platform === "copy") {
+        navigator.clipboard.writeText(websiteURL)
+            .then(() => alert("Website link copied! 🎉"))
+            .catch(() => alert("Unable to copy. Please copy the website URL manually."));
+    }
+}
+
