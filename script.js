@@ -1,6 +1,6 @@
 
 // 1. LIVE COUNTDOWN
-const newYear = new Date("January 1, 2026 00:00:00").getTime();
+const newYear = new Date("January 1, 2027 00:00:00").getTime();
 
 
 // UPDATED COUNTDOWN WITH GRAND CELEBRATION
