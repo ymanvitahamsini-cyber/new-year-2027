@@ -392,3 +392,98 @@ html {
     border-radius: 12px;
     margin-top: 15px;
 }
+
+/* GRAND MIDNIGHT CELEBRATION */
+
+#celebrationOverlay {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, #35005f, #100020, #05000d);
+    z-index: 1000;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.celebration-content {
+    position: relative;
+    z-index: 1002;
+    animation: celebrationEntrance 1.5s ease;
+}
+
+.celebration-emoji {
+    font-size: 3rem;
+    margin-bottom: 25px;
+    animation: bounceEmoji 1s infinite alternate;
+}
+
+.celebration-content h1 {
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    color: #ffd700;
+    text-shadow:
+        0 0 15px #ff0080,
+        0 0 35px #ff0080,
+        0 0 60px #ffd700;
+    margin-bottom: 15px;
+}
+
+.celebration-content h2 {
+    font-size: clamp(4rem, 12vw, 8rem);
+    color: #00eaff;
+    text-shadow: 0 0 40px #00eaff;
+}
+
+.celebration-content p {
+    color: white;
+    font-size: 1.2rem;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.celebration-message {
+    color: #ffd700 !important;
+    font-size: 1.4rem !important;
+}
+
+.celebration-content button {
+    margin-top: 25px;
+    padding: 16px 30px;
+    font-size: 1rem;
+}
+
+@keyframes celebrationEntrance {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes bounceEmoji {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-15px);
+    }
+}
+
+@media (max-width: 600px) {
+    .celebration-emoji {
+        font-size: 2rem;
+    }
+
+    .celebration-content p {
+        font-size: 1rem;
+    }
+}

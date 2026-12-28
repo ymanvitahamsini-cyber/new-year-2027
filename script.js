@@ -2,13 +2,26 @@
 // 1. LIVE COUNTDOWN
 const newYear = new Date("January 1, 2027 00:00:00").getTime();
 
+
+// UPDATED COUNTDOWN WITH GRAND CELEBRATION
+
+
+let celebrationStarted = false;
+
 function updateCountdown() {
     const now = new Date().getTime();
     const difference = newYear - now;
 
     if (difference <= 0) {
+
         document.getElementById("countdown").innerHTML =
             "<h2>🎉 HAPPY NEW YEAR 2027! 🎉</h2>";
+
+        if (!celebrationStarted) {
+            celebrationStarted = true;
+            startGrandCelebration();
+        }
+
         return;
     }
 
@@ -22,6 +35,7 @@ function updateCountdown() {
     document.getElementById("minutes").textContent = minutes;
     document.getElementById("seconds").textContent = seconds;
 }
+
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
@@ -215,4 +229,45 @@ function shareWebsite(platform) {
             .catch(() => alert("Unable to copy. Please copy the website URL manually."));
     }
 }
+
+// START GRAND CELEBRATION
+
+function startGrandCelebration() {
+
+    const overlay = document.getElementById("celebrationOverlay");
+
+    overlay.style.display = "flex";
+
+    // Launch multiple fireworks
+    for (let i = 0; i < 20; i++) {
+        setTimeout(() => {
+            createFirework(
+                Math.random() * canvas.width,
+                Math.random() * canvas.height * 0.7
+            );
+        }, i * 250);
+    }
+
+    // Continuous fireworks during celebration
+    const celebrationInterval = setInterval(() => {
+        if (overlay.style.display === "none") {
+            clearInterval(celebrationInterval);
+            return;
+        }
+
+        createFirework(
+            Math.random() * canvas.width,
+            Math.random() * canvas.height * 0.7
+        );
+
+    }, 500);
+}
+
+
+// CLOSE CELEBRATION
+
+function closeCelebration() {
+    document.getElementById("celebrationOverlay").style.display = "none";
+}
+
 
